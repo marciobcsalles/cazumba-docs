@@ -24,6 +24,10 @@ mantenha estoque e pedidos sincronizados.
 Em desenvolvimento ativo. Portado de um app single-tenant (Cazumbá Ateliê) para
 uma plataforma multi-tenant whitelabel.
 
-> _Código-fonte privado. Este repositório é a documentação pública do produto._
+## Loja ao vivo
 
-<!-- TODO: adicionar prints da Gestão e da loja pública -->
+Vitrine real rodando na plataforma — [cazumbatelie.com.br](https://www.cazumbatelie.com.br):
+
+[![Loja Cazumbá Ateliê](assets/cazumba-loja.png)](https://www.cazumbatelie.com.br)
+
+> _Código-fonte privado. Este repositório é a documentação pública do produto._
