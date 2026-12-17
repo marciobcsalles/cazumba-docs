@@ -30,4 +30,10 @@ Vitrine real rodando na plataforma — [cazumbatelie.com.br](https://www.cazumba
 
 [![Loja Cazumbá Ateliê](assets/cazumba-loja.png)](https://www.cazumbatelie.com.br)
 
+## Gestão
+
+Painel multi-tenant — estoque, materiais, produtos, coleções e pedidos:
+
+![Dashboard da Gestão](assets/cazumba-gestao.png)
+
 > _Código-fonte privado. Este repositório é a documentação pública do produto._
