@@ -36,4 +36,14 @@ Painel multi-tenant — estoque, materiais, produtos, coleções e pedidos:
 
 ![Dashboard da Gestão](assets/cazumba-gestao.png)
 
+Catálogo com custo, lucro, preço de venda e estoque por produto:
+
+![Produtos e estoque](assets/cazumba-produtos.png)
+
+## A plataforma
+
+Site do produto — [cazumbasoft.com](https://cazumbasoft.com):
+
+[![Cazumbá Software](assets/cazumba-plataforma.png)](https://cazumbasoft.com)
+
 > _Código-fonte privado. Este repositório é a documentação pública do produto._
